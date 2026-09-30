@@ -1,52 +1,46 @@
-# 👋 Hi there, I'm Lohith Kumar! 🚀  
+# Hi, I'm Lohith Kumar Neerukonda
 
+### Backend engineering + applied AI
 
+I build backend services, full-stack products and AI applications. My foundation is Java and Spring Boot; my recent work also uses Python, TypeScript and LLM orchestration.
 
-### **💻 Java Backend Engineer | 🏗️ Microservices Enthusiast**  
+My projects range from event-driven asset workflows to contract retrieval and voice assistants. I care about the work behind the demo: permissions, data models, integration boundaries, tests and what happens when a dependency fails.
 
-**Making Backend Less Boring** 😎  
+[Portfolio](https://lohithkumar.com/) · [LinkedIn](https://www.linkedin.com/in/lknnerukonda/)
 
-Passionate about **building scalable microservices**, **optimizing APIs**, and **yelling at unoptimized queries**. From **AI-powered automation** to **cloud-native architectures**, I bring ideas to life using **Spring Boot, AWS, Kafka, Kubernetes**, and just a *little* bit of caffeine ☕.  
+## Selected projects
 
----
+### [Friday](https://github.com/squid-beast/friday)
+A local-first voice AI assistant for macOS. Python, LangGraph and LiveKit connect multi-provider LLM routing, persistent memory and approval-gated actions, with offline stop controls and a SvelteKit dashboard. Model and speech calls use external providers.
 
-## **🛠️ Tech Stack (a.k.a My Superpowers 🦸‍♂️)**  
+### [Contract Validator AI](https://github.com/squid-beast/Contract-Validator-AI)
+A FastAPI contract-review application using hybrid keyword and pgvector retrieval. Documents are parsed and chunked for LLM-assisted checklist review, with clause-level evidence, validation history and PDF reports. Built to support traceable review, not replace legal judgment.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
-</p>
+### [SWAMP](https://github.com/squid-beast/swamp)
+A collaborative spreadsheet-to-database application built with Next.js, TypeScript and Supabase. CSV, Excel and JSON imports feed linked records, formulas and multiple views, with access controls, APIs and webhook automation.
 
----
+### [Asset Management](https://github.com/squid-beast/Asset-Management)
+A Spring Boot asset-lending backend with approval workflows, JWT authorization, Kafka event processing, WebSocket notifications and MySQL audit tracking.
 
-## **📊 GitHub Stats**  
+### [Receivly](https://github.com/squid-beast/Receivly)
+A Spring Boot and React/TypeScript invoicing application with customer management, invoice delivery, payment tracking, reminder workflows and authenticated dashboards.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=squid-beast&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+### [Expensum](https://github.com/squid-beast/Expensum)
+A Spring Boot and React/TypeScript expense-management application with shared household budgets, JWT authentication, invitations, expense comments and CSV reporting.
 
----
+## Stack I work with
 
-## **🚀 Fun Facts About Me**  
+- **Backend:** Java, Spring Boot, Python, FastAPI, REST APIs, JPA and Flyway.
+- **Frontend:** TypeScript, React, Next.js and SvelteKit.
+- **Data and messaging:** PostgreSQL, MySQL, Supabase, Kafka and AWS SQS.
+- **Applied AI:** LangGraph, LiveKit, pgvector/RAG, AWS Bedrock and Prophet forecasting.
+- **Delivery and testing:** Docker, JUnit, pytest, Vitest, Playwright and Prometheus/Grafana.
 
-🔹 I talk to **APIs** more than people.  
-🔹 My CI/CD pipeline is more reliable than my sleep schedule.  
-🔹 I believe **null** is not a bug, it's a feature.
+## How I approach the work
 
----
+- Keep business logic separate from vendor integrations and UI code.
+- Make permissions, approvals and failure cases explicit.
+- Treat AI output as something to check against evidence, not a source of truth.
+- Credit upstream projects and distinguish prototypes from finished capabilities.
 
-## **📫 Let’s Connect!**  
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lknnerukonda/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://github.com/squid-beast"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" /></a>
-</p>
-
-🚀 **Let’s build something awesome! (And try not to break production 🤞)**
+I'm interested in backend, full-stack and applied-AI software engineering roles where I can build useful products and stay close to the code.
