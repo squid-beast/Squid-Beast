@@ -1,46 +1,34 @@
-# Hi, I'm Lohith Kumar Neerukonda
+# Lohith Kumar Neerukonda
 
-### Backend engineering + applied AI
+### Software engineer running empirical studies of AI coding agents
 
-I build backend services, full-stack products and AI applications. My foundation is Java and Spring Boot; my recent work also uses Python, TypeScript and LLM orchestration.
+I study how LLM coding agents work with code that already exists: whether they reuse what a repository provides, how far a single benchmark run can be trusted, and what a developer needs to check before accepting an agent's change. I am applying for PhD positions in software engineering and AI agents for 2027. By day I am a Full Stack Engineer at Marvel Technologies, building the weekly grower-payment platform for Mastronardi Produce.
 
-My projects range from event-driven asset workflows to contract retrieval and voice assistants. I care about the work behind the demo: permissions, data models, integration boundaries, tests and what happens when a dependency fails.
+[Portfolio](https://lohithkumar.com/) · [LinkedIn](https://www.linkedin.com/in/lknnerukonda/) · [ORCID](https://orcid.org/0009-0007-0217-7036)
 
-[Portfolio](https://lohithkumar.com/) · [LinkedIn](https://www.linkedin.com/in/lknnerukonda/)
+## Research
 
-## Selected projects
+### [reuse-aware-agent](https://github.com/squid-beast/reuse-aware-agent): do coding agents reuse existing code?
+I gave Claude Haiku 5.5 (in mini-swe-agent) a list of five retrieved repository functions on 30 SWE-bench Verified tasks. The metrics and pass rules were fixed before any run, and every patch was graded by the official SWE-bench harness.
 
-### [Friday](https://github.com/squid-beast/friday)
-A local-first voice AI assistant for macOS. Python, LangGraph and LiveKit connect multi-provider LLM routing, persistent memory and approval-gated actions, with offline stop controls and a SvelteKit dashboard. Model and speech calls use external providers.
+- Mean reuse recall went from 0.72 to 0.65, which was not statistically significant (exact sign test, p = 0.625). The list cost about 20% more input tokens per task.
+- Three baseline runs on the same five tasks gave reuse recall from 0.32 to 0.72, so the next round runs each variant three times per task.
+- Code, saved runs, analysis and a [working paper](https://github.com/squid-beast/reuse-aware-agent/blob/main/paper/PAPER.md) (not peer reviewed) are public. CI rebuilds every reported number from the saved runs.
 
-### [Contract Validator AI](https://github.com/squid-beast/Contract-Validator-AI)
-A FastAPI contract-review application using hybrid keyword and pgvector retrieval. Documents are parsed and chunked for LLM-assisted checklist review, with clause-level evidence, validation history and PDF reports. Built to support traceable review, not replace legal judgment.
+## Engineering projects
 
-### [SWAMP](https://github.com/squid-beast/swamp)
-A collaborative spreadsheet-to-database application built with Next.js, TypeScript and Supabase. CSV, Excel and JSON imports feed linked records, formulas and multiple views, with access controls, APIs and webhook automation.
+- **[Contract Validator AI](https://github.com/squid-beast/Contract-Validator-AI):** FastAPI contract review with hybrid keyword and pgvector retrieval, LLM-assisted checklist review and clause-level evidence. Built to support traceable review, with the legal judgment left to people.
+- **[Friday](https://github.com/squid-beast/friday):** a local-first voice assistant for macOS in Python, LangGraph and LiveKit, with persistent memory, multi-provider LLM routing and approval-gated actions.
+- **[SWAMP](https://github.com/squid-beast/swamp):** a spreadsheet-to-database app in Next.js, TypeScript and Supabase with linked records, formulas, access controls and webhooks.
+- **[Receivly](https://github.com/squid-beast/Receivly):** a Spring Boot and React/TypeScript invoicing app with payment tracking and reminder workflows.
 
-### [Asset Management](https://github.com/squid-beast/Asset-Management)
-A Spring Boot asset-lending backend with approval workflows, JWT authorization, Kafka event processing, WebSocket notifications and MySQL audit tracking.
+## Tools
 
-### [Receivly](https://github.com/squid-beast/Receivly)
-A Spring Boot and React/TypeScript invoicing application with customer management, invoice delivery, payment tracking, reminder workflows and authenticated dashboards.
+- **Research:** Python, pytest, scikit-learn, sentence-transformers, Hugging Face datasets, DuckDB, mini-swe-agent, the SWE-bench harness, GitHub Actions CI.
+- **Engineering:** FastAPI, Java and Spring Boot, TypeScript and React, PostgreSQL, Kafka, Docker, AWS.
 
-### [Expensum](https://github.com/squid-beast/Expensum)
-A Spring Boot and React/TypeScript expense-management application with shared household budgets, JWT authentication, invitations, expense comments and CSV reporting.
+## How I work
 
-## Stack I work with
-
-- **Backend:** Java, Spring Boot, Python, FastAPI, REST APIs, JPA and Flyway.
-- **Frontend:** TypeScript, React, Next.js and SvelteKit.
-- **Data and messaging:** PostgreSQL, MySQL, Supabase, Kafka and AWS SQS.
-- **Applied AI:** LangGraph, LiveKit, pgvector/RAG, AWS Bedrock and Prophet forecasting.
-- **Delivery and testing:** Docker, JUnit, pytest, Vitest, Playwright and Prometheus/Grafana.
-
-## How I approach the work
-
-- Keep business logic separate from vendor integrations and UI code.
-- Make permissions, approvals and failure cases explicit.
-- Treat AI output as something to check against evidence, not a source of truth.
-- Credit upstream projects and distinguish prototypes from finished capabilities.
-
-I'm interested in backend, full-stack and applied-AI software engineering roles where I can build useful products and stay close to the code.
+- Write down the question, the metrics and the pass rules before running anything.
+- Report a negative result as it came out.
+- Check AI output against evidence before trusting it.
